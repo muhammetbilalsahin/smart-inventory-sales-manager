@@ -1,0 +1,29 @@
+.products-page h1 {
+    margin-bottom: 16px;
+}
+
+.products-page input {
+    padding: 6px;
+    margin-right: 6px;
+}
+
+.products-page table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+.products-page th,
+.products-page td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.products-page tr:hover {
+    background: #f9f9f9;
+}
+
+.products-page button {
+    padding: 6px 10px;
+    cursor: pointer;
+}
